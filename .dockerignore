@@ -1,0 +1,6 @@
+.git
+.github
+tests
+coverage.out
+.env
+config/*.env
